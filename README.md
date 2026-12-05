@@ -38,37 +38,6 @@ Feature| Description
 
 ---
 
-🏗️ System Architecture
-
-CivicNest is structured around interconnected platform components that support community management and digital collaboration.
-
-                  CIVICNEST
-                      |
-             FRONTEND APPLICATION
-                      |
-                API LAYER
-                      |
-        +-------------+-------------+
-        |             |             |
-   USER MODULE   COMMUNITY      RESOURCE
-                 MANAGEMENT    MANAGEMENT
-        |             |             |
-        +-------------+-------------+
-                      |
-              SERVICE LAYER
-                      |
-        +-------------+-------------+
-        |             |             |
-     EVENTS       NOTIFICATIONS   ANALYTICS
-        |             |             |
-        +-------------+-------------+
-                      |
-                DATABASE
-                      |
-             ADMIN DASHBOARD
-
----
-
 💻 Programming Languages
 
 <p>
